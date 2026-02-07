@@ -19,3 +19,8 @@ Create personalized cover letters for specific job roles
 Multiple tone and format options
 
 Clean, modern UI
+
+
+
+https://github.com/user-attachments/assets/ab0dc506-eb98-4e5f-b65c-7013dc801a9b
+
